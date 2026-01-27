@@ -1,0 +1,266 @@
+
+@font-face {
+  font-family: 'FZLanTingHeiS-DB-GB';
+  src: url('./assets/fonts/FZLanTingHeiS-DB-GB.TTF');
+}
+
+@font-face {
+  font-family: 'FZCuHeiSong-B-JF';
+  src: url('./assets/fonts/FZCuHeiSong-B-JF.TTF');
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family:
+    AlibabaSans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans',
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  background-image: url('./assets/bg.jpg');
+  background-size: 100% 100%;
+  background-repeat: repeat;
+}
+
+.colorWeak {
+  filter: invert(80%);
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
+.ant-pro-sider.ant-layout-sider.ant-pro-sider-fixed {
+  left: unset;
+}
+
+canvas {
+  display: block;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+@media (max-width: 768px) {
+  .ant-table {
+    width: 100%;
+    overflow-x: auto;
+    &-thead > tr,
+    &-tbody > tr {
+      > th,
+      > td {
+        white-space: pre;
+        > span {
+          display: block;
+        }
+      }
+    }
+  }
+}
+
+.ant-pro-global-header-right-content {
+  display: none !important;
+}
+
+.ant-layout {
+  background: transparent !important;
+}
+
+.ant-layout-content {
+  background: transparent !important;
+}
+
+.ant-pro-layout-content {
+  background: transparent !important;
+}
+
+.ant-pro-layout-bg-list {
+  display: none !important;
+}
+
+.ant-layout-header {
+  height: 160px !important;
+  backdrop-filter: none !important;
+  border-bottom: none !important;
+  background-image: url('./assets/headBg.jpg') !important;
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  z-index: 100; /* Ensure header is above content */
+}
+
+@media (max-width: 768px) {
+  .ant-layout-header {
+    height: 70px !important;
+  }
+}
+
+.ant-pro-global-header {
+  background: transparent !important;
+}
+
+.ant-pro-base-menu-horizontal-item-icon {
+  display: none !important;
+}
+
+.ant-pro-base-menu-horizontal-item-text {
+  font-family: 'FZCuHeiSong-B-JF';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 29px;
+  text-align: center;
+  color: #A2754C !important;
+  margin-left: 20px;
+}
+
+.ant-menu-item-selected .ant-pro-base-menu-horizontal-item-text {
+  color: #544025 !important;
+}
+
+.ant-menu-item:hover .ant-pro-base-menu-horizontal-item-text {
+  // opacity: 0.7;
+}
+
+/* Parent Menu Item Selected State */
+.ant-menu-submenu-selected .ant-pro-base-menu-horizontal-item-text {
+  color: #544025 !important; /* Keep selected color consistent with hover/active */
+}
+
+/* Hide left header title text next to logo */
+.ant-pro-top-nav-header .ant-pro-top-nav-header-logo h1,
+.ant-pro-global-header-logo h1 {
+  display: none !important;
+}
+
+/* Stack header: show centered title image above the menu */
+.ant-pro-top-nav-header-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ant-pro-top-nav-header-main-left {
+  min-width: auto !important;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px !important;
+}
+
+/* Center the top navigation menu items */
+.ant-pro-top-nav-header .ant-pro-base-menu {
+  justify-content: center !important;
+}
+
+/* Menu Item Separator */
+.ant-pro-top-nav-header .ant-menu-root > li {
+  position: relative;
+  margin: 0 10px !important; /* Reduced margin since we have fixed width */
+  overflow: visible !important; /* Ensure separator is visible */
+  width: 160px; /* Fixed width for alignment */
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  box-sizing: border-box;
+}
+
+.ant-pro-top-nav-header .ant-menu-root > li:not(:first-child)::before {
+  content: '/';
+  position: absolute;
+  left: -10px; /* Center in the 20px gap (10px margin-left of current + 10px margin-right of prev) */
+  top: 50%;
+  transform: translate(-50%, -50%); /* Center the character itself */
+  color: #A2754C;
+  font-family: 'FZCuHeiSong-B-JF';
+  font-size: 24px;
+  line-height: 1;
+  pointer-events: none;
+  z-index: 100; /* Ensure it sits on top */
+}
+
+/* Submenu Arrow */
+.ant-menu-submenu-title .ant-pro-base-menu-horizontal-item-text::after {
+  content: ' ⌵'; /* Unicode Down Arrow */
+  font-family: sans-serif; /* Use standard font for arrow */
+  font-size: 0.7em;
+  margin-left: 10px;
+  display: inline-block;
+  vertical-align: middle;
+  font-weight: bold;
+  position: relative;
+  top: -6px; /* Visual correction for centering */
+}
+
+/* Hide default Ant Design submenu arrow */
+.ant-menu-submenu-arrow {
+  display: none !important;
+}
+
+/* Submenu Popup Styles */
+.ant-menu-submenu-popup .ant-menu {
+  background: #FFFFFF !important;
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.25) !important;
+  border-radius: 4px; /* Optional: adds slight rounding */
+  // width: 120px !important; /* Match parent width for alignment */
+  // margin-left: 20px; /* Center alignment correction: (160px - 120px) / 2 = 20px */
+}
+
+.ant-menu-submenu-popup .ant-menu-item {
+  font-family: 'FZLanTingHeiS-DB-GB';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 19px;
+  color: #8E7867 !important;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  padding: 0 !important; /* Remove default padding to ensure true centering */
+  width: 100% !important;
+}
+
+/* Ensure selected/hover state color consistency or differentiation if needed */
+.ant-menu-submenu-popup .ant-menu-item-selected,
+.ant-menu-submenu-popup .ant-menu-item:hover {
+  background-color: rgba(142, 120, 103, 0.1) !important; /* Light brown background on hover */
+  color: #544025 !important; /* Darker brown text */
+}
+
+.ant-menu-submenu-popup .ant-menu-item .ant-pro-base-menu-horizontal-item-text,
+.ant-menu-submenu-popup .ant-menu-item .ant-menu-title-content {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit !important;
+  line-height: inherit;
+  // flex: 1;
+  text-align: center;
+  // padding-left: 12px;
+}
+
+.ant-pro-top-nav-header-main-left img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .ant-pro-top-nav-header {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .ant-pro-layout {
+    padding-inline: 0px !important;
+  }
+  
+  .ant-pro-layout-content {
+    padding-inline: 20px !important;
+  }
+}

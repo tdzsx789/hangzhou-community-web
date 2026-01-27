@@ -1,0 +1,295 @@
+.container {
+
+  /* 头部透明保持背景图可见 */
+  .ant-layout-header,
+  .ant-pro-global-header,
+  .ant-pro-top-nav-header {
+    background: transparent !important;
+  }
+
+  /* 菜单整体透明 */
+  .ant-pro-top-nav-header .ant-menu {
+    background: transparent !important;
+  }
+
+  /* 菜单容器（与 .navBar 对齐） */
+  .ant-pro-top-nav-header .ant-menu-horizontal {
+    width: 100%;
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 15px 0;
+    border-bottom: 1px solid #e8e0d0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* 菜单项（与 .navItem 对齐） */
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item {
+    margin: 0 15px;
+    font-size: 18px;
+    color: #5d4037;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+  }
+
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item a {
+    color: inherit;
+  }
+
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item:hover,
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item-active,
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item-selected {
+    color: #a05a2c;
+  }
+
+  /* 移动端换行 */
+  @media (max-width: 768px) {
+    .ant-pro-top-nav-header .ant-menu-horizontal {
+      flex-wrap: wrap;
+    }
+  }
+}
+
+.mainContent {
+  width: 100%;
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 20px 40px;
+  background-color: #fff;
+
+  @media (max-width: 768px) {
+    padding: 20px;
+  }
+}
+
+.contentWrapper {
+  width: 100%;
+  padding-top: 26px;
+
+  @media (max-width: 768px) {
+    padding-top: 12px;
+  }
+}
+
+.subTitle {
+  width: 100%;
+  max-width: 1340px;
+  margin: 0 auto;
+  height: 26px;
+  background: #F6F1E5;
+  font-family: 'FZCuHeiSong-B-JF';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #A2754C;
+  text-align: left;
+  padding-left: 14px;
+}
+
+.introText {
+  font-family: 'FZCuHeiSong-B-JF';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 40px;
+  color: #000000;
+  margin-bottom: 20px;
+
+  @media (max-width: 768px) {
+    font-size: 16px;
+    line-height: 22px;
+  }
+}
+
+.listItem {
+  width: 100%;
+  height: 90px;
+  /* Increased height for two lines */
+  background: #FFFFFF;
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+  cursor: pointer;
+
+  @media (max-width: 768px) {
+    height: auto;
+    padding: 10px 15px;
+    min-height: 60px;
+  }
+}
+
+.itemName {
+  width: 85%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  word-break: break-all;
+  font-family: 'FZLanTingHeiS-DB-GB';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  color: #000000;
+  margin-right: 16px;
+  text-align: justify;
+  white-space: pre-wrap;
+  /* Allow newlines in title if needed */
+
+  @media (max-width: 768px) {
+    font-size: 14px;
+    line-height: 20px;
+    width: 75%;
+    white-space: normal;
+  }
+}
+
+.itemDetail {
+  font-family: 'FZLanTingHeiS-DB-GB';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 28px;
+  color: #CD4619;
+  flex-shrink: 0;
+
+  @media (max-width: 768px) {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+.detailView {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.backBtn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  margin: 0 0 20px 0;
+  padding: 8px 16px;
+  background-color: #B1150F;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  width: fit-content;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s;
+  z-index: 10;
+
+  @media (max-width: 768px) {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.detailContentContainer {
+  flex: 1;
+  width: 100%;
+  margin: 0 auto 60px;
+  font-family: 'FZLanTingHeiS-DB-GB';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 36px;
+  text-align: justify;
+  color: #333;
+}
+
+/* Styles for structured case content */
+.caseTitle {
+  font-family: 'FZCuHeiSong-B-JF';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 48px;
+  text-align: center;
+  color: #B1150F;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  white-space: pre-line;
+
+  @media (max-width: 768px) {
+    padding-top: 12px;
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 20px;
+  }
+}
+
+.caseSummary {
+  font-family: 'FZLanTingHeiS-DB-GB';
+  font-size: 20px;
+  line-height: 36px;
+  color: #333;
+  margin-bottom: 40px;
+
+  @media (max-width: 768px) {
+    font-size: 12px;
+    line-height: 18px;
+    margin-bottom: 0px;
+  }
+
+  p {
+    margin-bottom: 20px;
+    text-indent: 2em;
+
+    @media (max-width: 768px) {
+      margin-bottom: 10px;
+    }
+  }
+}
+
+.caseImageContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.caseImage {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  @media (max-width: 768px) {
+    margin-bottom: 0px;
+  }
+}
+
+.caseImageCaption {
+  font-family: 'FZLanTingHeiS-DB-GB';
+  font-size: 16px;
+  color: #666;
+  text-align: center;
+  margin-top: 10px;
+
+  @media (max-width: 768px) {
+    font-size: 10px;
+    line-height: 16px;
+    margin-top: 0px;
+  }
+}

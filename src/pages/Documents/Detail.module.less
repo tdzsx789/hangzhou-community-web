@@ -1,0 +1,90 @@
+.detailPage {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9f9f9;
+  position: relative;
+}
+
+.backBtn {
+  margin: 20px 0 0 40px;
+  padding: 8px 16px;
+  background-color: #B1150F;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  width: fit-content;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.contentContainer {
+  flex: 1;
+  width: 80%;
+  max-width: 1000px;
+  margin: 20px auto 60px;
+  padding: 40px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+
+  font-family: 'FZLanTingHeiS-DB-GB';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 36px;
+  text-align: justify;
+  color: #333;
+
+  /* Ensure inner elements inherit or have correct styles */
+  div {
+    width: 100%;
+  }
+
+  strong {
+    font-family: 'FZCuHeiSong-B-JF';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 48px;
+    text-align: center;
+    color: #B1150F;
+    white-space: pre-line;
+    display: block; 
+    margin-bottom: 24px;
+  }
+
+  p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    color: #333;
+  }
+
+  b {
+    font-family: 'FZCuHeiSong-B-JF';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 48px;
+    text-align: center;
+    color: #B1150F;
+  }
+
+  /* Hide pagination related elements that might come from the HTML content */
+  div[id^="div_page_roll"],
+  div[id="div_currpage"] {
+    display: none !important;
+  }
+}

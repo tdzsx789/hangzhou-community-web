@@ -1,0 +1,225 @@
+.container {
+  height: calc(100vh - 225px);
+  background-image: url('../../assets/homeBg.jpg');
+  background-size: contain;
+  background-position: center;
+  background-repeat: repeat;
+
+  /* 头部透明保持背景图可见 */
+  .ant-layout-header,
+  .ant-pro-global-header,
+  .ant-pro-top-nav-header {
+    background: transparent !important;
+  }
+
+  /* 菜单整体透明 */
+  .ant-pro-top-nav-header .ant-menu {
+    background: transparent !important;
+  }
+
+  /* 菜单容器（与 .navBar 对齐） */
+  .ant-pro-top-nav-header .ant-menu-horizontal {
+    width: 100%;
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 15px 0;
+    border-bottom: 1px solid #e8e0d0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* 菜单项（与 .navItem 对齐） */
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item {
+    margin: 0 15px;
+    font-size: 18px;
+    color: #5d4037;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+  }
+
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item a {
+    color: inherit;
+  }
+
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item:hover,
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item-active,
+  .ant-pro-top-nav-header .ant-menu-horizontal>.ant-menu-item-selected {
+    color: #a05a2c;
+  }
+
+  /* 移动端换行 */
+  @media (max-width: 768px) {
+    height: calc(100vh - 130px);
+
+    .ant-pro-top-nav-header .ant-menu-horizontal {
+      flex-wrap: wrap;
+    }
+  }
+}
+
+.header {
+  width: 100%;
+  padding: 20px 0;
+  text-align: center;
+  border-bottom: 1px solid #d9d0c0;
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+  // Placeholder for the calligraphy logo
+  font-family: "Kaiti SC", "KaiTi", serif;
+}
+
+.navBar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 0;
+  width: 100%;
+  max-width: 1340px;
+  border-bottom: 1px solid #e8e0d0;
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+  }
+}
+
+.navItem {
+  margin: 0 15px;
+  font-size: 18px;
+  color: #5d4037; // Brownish color
+  cursor: pointer;
+  position: relative;
+  font-weight: 500;
+  transition: all 0.3s;
+
+  &:hover {
+    color: #a05a2c;
+  }
+}
+
+.separator {
+  color: #ccc;
+  margin: 0 5px;
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 120px 20px 40px;
+}
+
+.titleSection {
+  text-align: center;
+  margin-bottom: 60px;
+  /* Removed background color and padding for image title */
+}
+
+.titleImage {
+  max-width: 100%;
+  height: auto;
+  /* Adjust width if needed, e.g., width: 600px; */
+}
+
+.mainTitle {
+  display: none;
+  /* Hide old text title styles just in case */
+}
+
+.buttonGrid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.actionButton {
+  width: 210px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('../../assets/buttonBg.png');
+  background-size: cover;
+  /* Or contain, depending on the image aspect ratio */
+  background-repeat: no-repeat;
+  background-position: center;
+  border: none;
+  /* Remove border if the image includes it */
+  border-radius: 4px;
+  box-shadow: none;
+  /* Remove default shadow if not needed with image */
+  font-family: 'FZLanTingHeiS-DB-GB';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 33px;
+  text-align: center;
+  color: #544025;
+  cursor: pointer;
+  transition: all 0.3s;
+
+  &:hover {
+    transform: translateY(-2px);
+    /* box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1); */
+    /* background: #fff; */
+    /* Don't override background image on hover unless intended */
+    /* border-color: #a05a2c; */
+    color: #a05a2c;
+    filter: brightness(1.05);
+    /* Optional: brighten on hover */
+  }
+}
+
+// Mobile adaptation
+@media (max-width: 768px) {
+  .mainContent {
+    padding: 20px 20px;
+    height: 100%;
+  }
+
+  .titleSection {
+    margin-bottom: 20px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .titleImage {
+    width: 100%;
+    height: auto;
+  }
+
+  .navBar {
+    display: none; // Hide custom nav on mobile, rely on Drawer or transform it
+  }
+
+  .mainTitle {
+    font-size: 36px;
+  }
+
+  .buttonGrid {
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+  }
+
+  .actionButton {
+    width: 200px;
+    height: 60px;
+    // margin-bottom: 15px;
+  }
+}
